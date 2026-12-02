@@ -111,16 +111,22 @@ a:active {
 }
 
 .social-icons a {
-	display: inline-block;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
 	height: 3.5rem;
 	width: 3.5rem;
 	background-color: var(--accent);
 	color: #fff !important;
 	border-radius: 100%;
 	text-align: center;
-	font-size: 1.5rem;
-	line-height: 3.5rem;
 	margin-right: 1rem;
+}
+
+.social-icons a svg {
+	width: 1.35rem;
+	height: 1.35rem;
+	display: block;
 }
 
 .social-icons a:hover {
@@ -144,6 +150,10 @@ a:active {
 .custom-padding {
 	/* spacing from text to right side of screen */
 	padding-right: 20%;
+}
+
+#sideNav .navbar-nav .nav-item .nav-link.active {
+	color: #fff !important;
 }
 
 #sideNav .navbar-nav .nav-item .nav-link {
@@ -237,7 +247,8 @@ section.resume-section2 .resume-item .resume-date {
 	text-align: center;
 }
 
-.project-right img {
+.project-right img,
+.project-right video {
 	max-height: 220px;
 	max-width: 70%;
 	object-fit: contain;
@@ -289,7 +300,8 @@ section.resume-section2 .resume-item .resume-date {
 	height: 100%;
 }
 
-.project-tile-media img {
+.project-tile-media img,
+.project-tile-media video {
 	max-width: 100%;
 	max-height: 100%;
 	width: auto;
@@ -467,7 +479,8 @@ section.resume-section2 .resume-item .resume-date {
 		text-align: center;
 	}
 
-	.project-right img {
+	.project-right img,
+	.project-right video {
 		height: 70%;
 		width: 70%;
 		border-radius: 5px;
@@ -542,7 +555,8 @@ section.resume-section2 .resume-item .resume-date {
 		float: none;
 	}
 
-	.project-right img {
+	.project-right img,
+	.project-right video {
 		height: 90%;
 		width: 90%;
 		border-radius: 5px;
