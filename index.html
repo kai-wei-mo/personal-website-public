@@ -6,11 +6,24 @@
   <meta charset="utf-8">
   <meta name="description" content="My developer portfolio.">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    base-uri 'self';
+    object-src 'none';
+    script-src 'self' 'unsafe-inline';
+    style-src 'self' 'unsafe-inline';
+    img-src 'self' data: https://raw.githubusercontent.com https://img.youtube.com https://upload.wikimedia.org;
+    font-src 'self';
+    form-action 'self' https://formsubmit.co;
+    connect-src 'self';
+    upgrade-insecure-requests;
+  ">
 
-  <meta name="image" content="/media/img/og.png" />
+  <meta name="image" content="/media/img/open-graph-preview.png" />
   <meta property="og:title" content="Kai Wei Mo" />
   <meta property="og:description" content="Kai Wei Mo's Developer Portfolio" />
-  <meta property="og:image" content="/media/img/og.png" />
+  <meta property="og:image" content="/media/img/open-graph-preview.png" />
 
   <link rel="apple-touch-icon" sizes="180x180" href="./media/favicons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="./media/favicons/favicon-32x32.png">
@@ -19,13 +32,8 @@
 
   <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="vendor/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="./css/fonts.css">
   <link rel="stylesheet" href="./css/style.css">
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-    integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="shortcut icon" href="./media/favicon.ico" type="image/x-icon">
 </head>
 
@@ -41,7 +49,7 @@
       <span class="d-block d-lg-none">Kai Wei Mo</span>
       <!-- on smaller screens, appears in navigation bar at top of page -->
       <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2"
-          src="./media/img/pfp.png"></span>
+          src="./media/img/pfp.jpg"></span>
     </a>
 
     <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
@@ -64,7 +72,7 @@
           <a class="nav-link js-scroll-trigger" href="#contact">Contact</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="./media/Kai_Wei_Mo_Resume.pdf" target="_blank">Resume</a>
+          <a class="nav-link" href="./media/Kai_Wei_Mo_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
         </li>
       </ul>
     </div>
@@ -75,7 +83,7 @@
   <div class="container-fluid p-0">
     <section class=" resume-section2 p-3 p-lg-5 d-flex align-items-center" id="about">
       <div class="w-100">
-        <span class="photo-mobile"><img class="img-fluid2 rounded-circle" src="./media/img/pfp.png"></span>
+        <span class="photo-mobile"><img class="img-fluid2 rounded-circle" src="./media/img/pfp.jpg"></span>
 
         <div class="tagline-mobile subheading">Hi there! I'm...</div>
         <h1 class="name-mobile mb-0">Kai Wei <span class="text-primary">Mo</span></h1>
@@ -89,27 +97,27 @@
 
             <br><br>
 
-            I'm a Computer Science graduate from the <a href="https://uwaterloo.ca/" target="_blank">University of Waterloo</a>.
-            I'm currently a Platform Engineer at <a href="https://akunacapital.com/" target="_blank">Akuna Capital</a>,
+            I'm a Computer Science graduate from the <a href="https://uwaterloo.ca/" target="_blank" rel="noopener noreferrer">University of Waterloo</a>.
+            I'm currently a Platform Engineer at <a href="https://akunacapital.com/" target="_blank" rel="noopener noreferrer">Akuna Capital</a>,
             where I was previously a Platform Engineer Intern.
             I like using tech to solve difficult problems.
 
             <br><br>
 
-            When I'm not working, I like to read books and go for runs by the Chicago Lakefront.
+            When I'm not working, I like to expand my homelab and go for runs by the Chicago Lakefront.
             Feel free to <strong>reach out with any opportunities</strong> — I'd love to hear from you.
           </p>
         </div>
 
         <div class="social-icons">
-          <a href="https://github.com/kai-wei-mo" target="_blank">
+          <a href="https://github.com/kai-wei-mo" target="_blank" rel="noopener noreferrer">
             <i class="fab fa-github"></i>
           </a>
-          <a href="https://www.linkedin.com/in/kai-wei-mo/" target="_blank">
+          <a href="https://www.linkedin.com/in/kai-wei-mo/" target="_blank" rel="noopener noreferrer">
             <i class="fab fa-linkedin-in"></i>
           </a>
-          <a href="./media/Kai_Wei_Mo_Resume.pdf" target="_blank">
-            <i class="fas fa-file-pdf"></i>
+          <a href="./media/Kai_Wei_Mo_Resume.pdf" target="_blank" rel="noopener noreferrer">
+            <i class="fas fa-file-lines"></i>
           </a>
         </div>
       </div>
@@ -122,7 +130,7 @@
       <div class="w-100">
         <h2 class="mb-4">Experience &#128188;</h2>
         <div class="experience-list">
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">Aug 2025 &ndash; Present</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -135,7 +143,7 @@
                 <p class="experience-desc">Building and operating platform infrastructure for the firm.</p>
               </div>
             </article>
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">Jun 2024 &ndash; Aug 2024</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -148,7 +156,7 @@
                 <p class="experience-desc">Enhanced company-wide Jenkins uptime through Kubernetes cluster migration, introducing SSO for authn+authz, optimizing image and plugin upgrades to reduce maintenance toil. Developed and implemented comprehensive monitoring and alerting solutions for core services.</p>
               </div>
             </article>
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">Jan 2024 &ndash; Apr 2024</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -161,7 +169,7 @@
                 <p class="experience-desc">Brought developer automation platform from previous internship into production, benefiting all Apple Watch Health Software teams. Migrated and implemented high availability and data resilience for organization's credential manager. Introduced Splunk for enhanced logging capabilities for various projects.</p>
               </div>
             </article>
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">May 2023 &ndash; Aug 2023</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -174,7 +182,7 @@
                 <p class="experience-desc">Overhauled company-wide onprem cluster management, introducing features such as automated cluster version upgrades, multitenant isolated work environments, shared CRDs, and centralized networking. Achieved reduction in provisioning/maintenance times and manual intervention frequency.</p>
               </div>
             </article>
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">Jan 2023 &ndash; Apr 2023</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -187,7 +195,7 @@
                 <p class="experience-desc">Built a developer automation platform with custom domain-specific language (DSL), for highly customizable automations to increase productivity and visibility in dev workflows.</p>
               </div>
             </article>
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">Sep 2022 &ndash; Dec 2022</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -200,7 +208,7 @@
                 <p class="experience-desc">Prototyped bluegreen deployments for SAP's cloud orchestration platform using Kubernetes and Helm for hotswapping services in testing pipelines to reduce test time and infrastructure costs.</p>
               </div>
             </article>
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">Sep 2022 &ndash; Dec 2022</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -213,7 +221,7 @@
                 <p class="experience-desc">Improved Children's Aid Society of Algoma's CMS by enhancing web app backend. Created models, services, and REST API endpoints to support the web app's functionality in Python, Flask, and SQLAlchemy with PostgreSQL.</p>
               </div>
             </article>
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">Jan 2022 &ndash; Apr 2022</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -223,10 +231,10 @@
                   <p class="experience-role">Site Reliability Engineer Intern</p>
                   </div>
                 </div>
-                <p class="experience-desc">I led the R&D of a new intelligent EKS cluster autoscaling tool called Karpenter — <a href="https://medium.com/@kai-wei-mo/redesigning-kubernetes-cluster-autoscaling-using-karpenter-for-intelligent-node-provisioning-and-a721d891e988">read my blog about this cutting-edge technology!</a> Saves big bucks (millions) and reduces networking latency too.</p>
+                <p class="experience-desc">I led the R&D of a new intelligent EKS cluster autoscaling tool called Karpenter — <a href="https://medium.com/@kai-wei-mo/redesigning-kubernetes-cluster-autoscaling-using-karpenter-for-intelligent-node-provisioning-and-a721d891e988">read my blog about this cutting-edge technology!</a> Saves big bucks (millions per year) and reduces networking latency too.</p>
               </div>
             </article>
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">Jan 2022 &ndash; Apr 2022</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -239,7 +247,7 @@
                 <p class="experience-desc">Increased availability of systems for autonomous vehicle training. Created Java Spring app to access rosbag training data stored in S3.</p>
               </div>
             </article>
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">Jun 2021 &ndash; Jan 2022</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -252,7 +260,7 @@
                 <p class="experience-desc">Frontend development using React and TypeScript. Introduced deployment and testing automations with Vercel and GitHub Actions.</p>
               </div>
             </article>
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">May 2021 &ndash; Aug 2021</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -265,7 +273,7 @@
                 <p class="experience-desc">Set up a new Jenkins with HAProxy and company wide SSO and RBAC. Wrote automated backups for Jenkins and wrote Postman tests too.</p>
               </div>
             </article>
-            <article class="experience-entry" data-aos="fade-up" data-aos-once="true">
+            <article class="experience-entry">
               <div class="experience-dates">Apr 2021 &ndash; Aug 2021</div>
               <div class="experience-body">
                 <div class="experience-header">
@@ -288,255 +296,227 @@
       <div class="w-100">
         <h2 class="mb-4">Projects &#128187;</h2>
 
-        <!-- HOMELAB -->
+        <div class="featured-projects">
+          <div class="featured-project">
+            <div class="project-left">
+              <p class="project-font">Homelab</p>
+              <p class="project-font2">
+                A self-hosted home lab on a Linux box, a Mac Mini, and some refurbished hardware. Ansible bootstraps
+                the stack with K3s, Argo CD, my own NFS file server, WireGuard, Tailscale, and Cloudflare tunnels; a
+                GitOps repo then deploys media (Immich, Jellyfin, Calibre-Web), monitoring
+                (Prometheus, Grafana, Loki), smart home (Home Assistant), and more.
 
-        <div style="display:inline-block; width: 100%;">
-          <div class="project-left">
-            <p class="project-font">Homelab</p>
-            <p class="project-font2">
-              A self-hosted home lab on a Linux box, a Mac Mini, and some refurbished hardware. Ansible bootstraps
-              the stack with K3s, Argo CD, my own NFS file server, WireGuard, Tailscale, and Cloudflare tunnels; a
-              GitOps repo then deploys media (Jellyfin, Plex), photo backup (Immich), monitoring (Prometheus, Grafana,
-              Loki), smart home (Home Assistant), and more.
+                <br><br>
 
-              <br><br>
+                View on GitHub at <a href="https://github.com/kai-wei-mo/homelab-ansible" target="_blank" rel="noopener noreferrer">homelab-ansible</a>,
+                <a href="https://github.com/kai-wei-mo/homelab-core-infra" target="_blank" rel="noopener noreferrer">homelab-core-infra</a>,
+                and <a href="https://github.com/kai-wei-mo/terraform-aws" target="_blank" rel="noopener noreferrer">terraform-aws</a>.
+                Provisioned with Ansible; services managed with Kubernetes, Helm, and Argo CD; backups made to AWS.
+              </p>
+            </div>
 
-              View on GitHub at <a href="https://github.com/kai-wei-mo/homelab-ansible" target="_blank">homelab-ansible</a>
-              and <a href="https://github.com/kai-wei-mo/homelab-core-infra" target="_blank">homelab-core-infra</a>.
-              Provisioned with Ansible; services managed with Kubernetes, Helm, and Argo CD.
-            </p>
+            <div class="project-right">
+              <img src="./media/img/homelab.jpeg"
+                alt="Homelab setup with Mac Mini, Linux boxes, and networking gear">
+            </div>
           </div>
 
-          <div class="project-right">
-            <img src="https://preview.redd.it/my-first-homelab-do-you-have-any-ideas-advice-to-start-v0-wtupr5198ptf1.jpeg?width=1080&crop=smart&auto=webp&s=dc4ebcd567bf0203a81c3d75e4eb7b9cd4dfe128"
-              alt="Homelab setup with Mac Mini, Linux boxes, and networking gear">
+          <div class="featured-project">
+            <div class="project-left">
+              <p class="project-font">Finance Investments</p>
+              <p class="project-font2">
+                A portfolio tracker that measures stock-selection quality against a matched-cash-flow benchmark.
+                Imports brokerage exports from Robinhood and Wealthsimple Trade and compares the book to indexes
+                such as SPY.
+
+                <br><br>
+
+                View on <a href="https://github.com/kai-wei-mo/finance-investments" target="_blank" rel="noopener noreferrer">GitHub</a>. See the
+                live demo at <a href="https://investments-demo.chaewon.io/" target="_blank" rel="noopener noreferrer">investments-demo.chaewon.io</a>.
+                Created with Python, FastAPI, React, and TypeScript.
+              </p>
+            </div>
+
+            <div class="project-right">
+              <img src="https://raw.githubusercontent.com/kai-wei-mo/finance-investments/main/docs/demo.png" alt="Finance Investments portfolio dashboard">
+            </div>
           </div>
+
+          <div class="featured-project">
+            <div class="project-left">
+              <p class="project-font">Finance Statements</p>
+              <p class="project-font2">
+                Normalizes bank statement CSVs into one categorized ledger, then explores spending, activity, and card
+                credits in a web UI. Supports American Express, Bilt, Capital One, Chase, and U.S. Bank.
+
+                <br><br>
+
+                View on <a href="https://github.com/kai-wei-mo/finance-statements" target="_blank" rel="noopener noreferrer">GitHub</a>. See the
+                live demo at <a href="https://statements-demo.chaewon.io/" target="_blank" rel="noopener noreferrer">statements-demo.chaewon.io</a>.
+                Created with Python, FastAPI, React, and TypeScript.
+              </p>
+            </div>
+
+            <div class="project-right">
+              <img src="https://raw.githubusercontent.com/kai-wei-mo/finance-statements/main/docs/demo.png" alt="Finance Statements spending dashboard">
+            </div>
+          </div>
+
         </div>
 
-        <!-- LEAGUE SUMMONER TRACKER -->
+        <h3 class="more-projects-heading">More projects</h3>
+        <div class="project-grid">
+          <article class="project-tile">
+            <div class="project-tile-media">
+              <img src="https://raw.githubusercontent.com/kai-wei-mo/league-cooldown-tracker/main/docs/demo.png"
+                alt="League Cooldown Tracker demo" loading="lazy">
+            </div>
+            <div class="project-tile-body">
+              <h4 class="project-tile-title">League Cooldown Tracker</h4>
+              <p class="project-tile-desc">Tracks summoner and ability cooldowns mid-game to provide a tactical advantage.</p>
+              <p class="project-tile-meta">React · TypeScript · Vite</p>
+              <p class="project-tile-links">
+                <a href="https://github.com/kai-wei-mo/league-cooldown-tracker" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </p>
+            </div>
+          </article>
 
-        <div style="display:inline-block; width: 100%;">
-          <div class="project-left">
-            <p class="project-font">League Summoner Tracker</p>
-            <p class="project-font2">
-              A web app and desktop overlay for tracking enemy summoner spell and ultimate cooldowns in a
-              <em>League of Legends</em> match, providing users a gameplay advantage.
+          <article class="project-tile">
+            <div class="project-tile-media">
+              <a href="https://www.youtube.com/watch?v=gLSVFT6-tY0" target="_blank" rel="noopener noreferrer">
+                <img src="https://img.youtube.com/vi/gLSVFT6-tY0/hqdefault.jpg"
+                  alt="Tiny Tower coin farmer demo video" loading="lazy">
+              </a>
+            </div>
+            <div class="project-tile-body">
+              <h4 class="project-tile-title">Tiny Tower Coin Farmer</h4>
+              <p class="project-tile-desc">Computer-vision bot that farms coins in Tiny Tower with OpenCV and PyAutoGUI.</p>
+              <p class="project-tile-meta">Python · OpenCV · Pillow</p>
+              <p class="project-tile-links">
+                <a href="https://www.youtube.com/watch?v=gLSVFT6-tY0" target="_blank" rel="noopener noreferrer">YouTube</a>
+              </p>
+            </div>
+          </article>
 
-              <br><br>
+          <article class="project-tile">
+            <div class="project-tile-media">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/ChessSet.jpg" alt="Chess" loading="lazy">
+            </div>
+            <div class="project-tile-body">
+              <h4 class="project-tile-title">Chess</h4>
+              <p class="project-tile-desc">CS247 final project with multiplayer and four AI difficulty levels. Code only available on request due to academic integrity policies.</p>
+              <p class="project-tile-meta">C++ · SDL</p>
+            </div>
+          </article>
 
-              View on <a href="https://github.com/kai-wei-mo/league-summoner-tracker" target="_blank">GitHub</a>.
-              Created with React, TypeScript, and Vite.
-            </p>
-          </div>
+          <article class="project-tile">
+            <div class="project-tile-media">
+              <img src="./media/img/ready-set-grow.png" alt="Ready Set Grow" loading="lazy">
+            </div>
+            <div class="project-tile-body">
+              <h4 class="project-tile-title">Ready Set Grow</h4>
+              <p class="project-tile-desc">Smart plant monitoring system with a mobile app and Arduino sensors.</p>
+              <p class="project-tile-meta">Java · AWS · Arduino</p>
+              <p class="project-tile-links">
+                <a href="https://github.com/kai-wei-mo/ready-set-grow" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </p>
+            </div>
+          </article>
 
-          <div class="project-right">
-            <img src="https://raw.githubusercontent.com/kai-wei-mo/league-summoner-tracker/main/demo.png"
-              alt="League Summoner Tracker demo">
-          </div>
+          <article class="project-tile">
+            <div class="project-tile-media">
+              <img src="./media/img/webcam-paint-demo.gif"
+                alt="Webcam Paint demo" loading="lazy">
+            </div>
+            <div class="project-tile-body">
+              <h4 class="project-tile-title">Webcam Paint</h4>
+              <p class="project-tile-desc">Draw diagrams by holding objects in front of a webcam, built for remote teaching.</p>
+              <p class="project-tile-meta">Python · OpenCV · NumPy</p>
+              <p class="project-tile-links">
+                <a href="https://github.com/kai-wei-mo/webcam-paint" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project-tile">
+            <div class="project-tile-media">
+              <img src="https://raw.githubusercontent.com/kai-wei-mo/muse-sort/main/src/assets/demo.PNG"
+                alt="MuseSort" loading="lazy">
+            </div>
+            <div class="project-tile-body">
+              <h4 class="project-tile-title">MuseSort</h4>
+              <p class="project-tile-desc">In-browser sorting visualizer that turns algorithms into music.</p>
+              <p class="project-tile-meta">React · Node</p>
+              <p class="project-tile-links">
+                <a href="https://github.com/kai-wei-mo/muse-sort" target="_blank" rel="noopener noreferrer">GitHub</a>
+                ·
+                <a href="https://kai-wei-mo.github.io/muse-sort/" target="_blank" rel="noopener noreferrer">Demo</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project-tile">
+            <div class="project-tile-media">
+              <img src="https://raw.githubusercontent.com/kai-wei-mo/spotify-rewind/main/client/public/og.png"
+                alt="Spotify Rewind" loading="lazy">
+            </div>
+            <div class="project-tile-body">
+              <h4 class="project-tile-title">Spotify Rewind</h4>
+              <p class="project-tile-desc">Revisit top songs and artists, then export them to a playlist.</p>
+              <p class="project-tile-meta">React · Express · AWS</p>
+              <p class="project-tile-links">
+                <a href="https://github.com/kai-wei-mo/spotify-rewind" target="_blank" rel="noopener noreferrer">GitHub</a>
+                ·
+                <a href="https://spotifyrewind.dev/" target="_blank" rel="noopener noreferrer">Demo</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project-tile">
+            <div class="project-tile-media">
+              <img src="./media/img/epilepsy-guard.gif" alt="Epilepsy Guard demo" loading="lazy">
+            </div>
+            <div class="project-tile-body">
+              <h4 class="project-tile-title">Epilepsy Guard</h4>
+              <p class="project-tile-desc">Discord bot that detects and censors potentially epileptic GIFs.</p>
+              <p class="project-tile-meta">Python · Pillow · Discord.py</p>
+              <p class="project-tile-links">
+                <a href="https://github.com/kai-wei-mo/epilepsy-guard" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project-tile">
+            <div class="project-tile-media">
+              <img src="https://raw.githubusercontent.com/kai-wei-mo/flappy-bird/main/demo.gif" alt="Flappy Bird demo"
+                loading="lazy">
+            </div>
+            <div class="project-tile-body">
+              <h4 class="project-tile-title">Flappy Bird</h4>
+              <p class="project-tile-desc">Classic clone featuring basic game physics.</p>
+              <p class="project-tile-meta">Python · Pygame</p>
+              <p class="project-tile-links">
+                <a href="https://github.com/kai-wei-mo/flappy-bird" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project-tile">
+            <div class="project-tile-media">
+              <img src="https://raw.githubusercontent.com/kai-wei-mo/careys-computers/master/preview/product.PNG"
+                alt="Carey's Computers storefront" loading="lazy">
+            </div>
+            <div class="project-tile-body">
+              <h4 class="project-tile-title">Carey's Computers</h4>
+              <p class="project-tile-desc">Mock online store with search, auth, cart, checkout, and refunds. Built for ICS4U1.</p>
+              <p class="project-tile-meta">HTML/CSS/JS · MySQL · PHP</p>
+              <p class="project-tile-links">
+                <a href="https://github.com/kai-wei-mo/careys-computers" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </p>
+            </div>
+          </article>
         </div>
-
-        <!-- TINY TOWER COIN FARMER -->
-
-        <div style="display:inline-block; width: 100%;">
-          <div class="project-left">
-            <p class="project-font">Tiny Tower Coin Farmer</p>
-            <p class="project-font2">
-              A Python automation bot that farms coins in <em>Tiny Tower</em>, the mobile game. Uses computer vision
-              (OpenCV, PIL) to detect on-screen UI elements and PyAutoGUI to tap through the game automatically.
-
-              <br><br>
-
-              Watch the <a href="https://www.youtube.com/watch?v=gLSVFT6-tY0" target="_blank">demo on YouTube</a>.
-              Created with Python, OpenCV, Pillow, and PyAutoGUI.
-            </p>
-          </div>
-
-          <div class="project-right">
-            <a href="https://www.youtube.com/watch?v=gLSVFT6-tY0" target="_blank">
-              <img src="https://img.youtube.com/vi/gLSVFT6-tY0/hqdefault.jpg"
-                alt="Tiny Tower coin farmer demo video">
-            </a>
-          </div>
-        </div>
-
-        <!-- SPOTIFY REWIND -->
-
-        <div style="display:inline-block; width: 100%;">
-          <div class="project-left">
-            <p class="project-font">Spotify Rewind</p>
-            <p class="project-font2">
-              A React webapp that allows users to revisit their top songs and artists from the past and export them to
-              a playlist. Features include top songs/artists, playlist creation, recently played, and more.
-
-              <br><br>
-
-              View on <a href="https://github.com/kai-wei-mo/spotify-rewind" target="_blank">GitHub</a>. See the live
-              demo on <a href="https://spotifyrewind.dev/" target="_blank">spotifyrewind.dev</a>. Created with
-              React, Express, and Spotify API. Deployed using Terraform, Docker, and AWS.
-            </p>
-          </div>
-
-          <div class="project-right">
-            <img src="https://raw.githubusercontent.com/kai-wei-mo/spotify-rewind/main/client/public/og.png">
-          </div>
-        </div>
-
-        <!-- WEBCAM PAINT -->
-
-        <div style="display:inline-block; width: 100%;">
-          <div class="project-left">
-            <p class="project-font">Webcam Paint</p>
-            <p class="project-font2">
-              An OpenCV2 project for teachers to draw diagrams by holding physical objects in front of their webcam,
-              made at the beginning of the COVID-19 pandemic.
-
-              <br><br>
-
-              View on <a href="https://github.com/kai-wei-mo/webcam-paint" target="_blank">GitHub</a>. Created with
-              Python, OpenCV2, and NumPy.
-            </p>
-          </div>
-
-          <div class="project-right">
-            <img src="https://github.com/kai-wei-mo/webcam-paint/blob/master/webcam-paint-demo.gif?raw=true">
-          </div>
-        </div>
-
-        <!-- CAREY'S COMPUTERS -->
-
-        <div style="display:inline-block; width: 100%;">
-          <div class="project-left">
-            <p class="project-font">Carey's Computers</p>
-            <p class="project-font2">
-              A mock online store like Amazon. Features include product search and filtering, user authentication,
-              shopping cart, and checkout/refund.
-
-              <br><br>
-
-              View on <a href="https://github.com/kai-wei-mo/careys-computers" target="_blank">GitHub</a>. Created with
-              HTML/CSS/JS, MySQL, and PHP.
-            </p>
-          </div>
-
-          <div class="project-right">
-            <img src="https://raw.githubusercontent.com/kai-wei-mo/careys-computers/master/preview/product.PNG">
-          </div>
-        </div>
-
-        <!-- EPILEPSY GUARD -->
-
-        <div style="display:inline-block; width: 100%;">
-          <div class="project-left">
-            <p class="project-font">Epilepsy Guard</p>
-            <p class="project-font2">
-              A Discord bot that detects potentially epileptic GIFs and censors them. This project was a learning
-              experience on image processing and how to quantify the difference between two frames in an epileptic GIF.
-
-              <br><br>
-
-              View on <a href="https://github.com/kai-wei-mo/epilepsy-guard" target="_blank">GitHub</a>. Created with
-              Python, Pillow, and Discord.py.
-            </p>
-          </div>
-
-          <div class="project-right">
-            <img src="./media/img/epilepsy-guard.gif">
-          </div>
-        </div>
-
-        <!-- FLAPPY BIRD -->
-
-        <div style="display:inline-block; width: 100%;">
-          <div class="project-left">
-            <p class="project-font">Flappy Bird</p>
-            <p class="project-font2">
-              <a href="https://en.wikipedia.org/wiki/Flappy_Bird" target="_blank">Flappy Bird</a> is a game where the
-              player must avoid obstacles to increase their score. This project features pixel-perfect collisions and
-              elementary game physics.
-
-              <br><br>
-
-              View on <a href="https://github.com/kai-wei-mo/flappy-bird" target="_blank">GitHub</a>. Created with
-              Python and Pygame.
-            </p>
-          </div>
-
-          <div class="project-right">
-            <img src="https://github.com/kai-wei-mo/flappy-bird/raw/main/demo.gif">
-          </div>
-        </div>
-
-        <!-- MUSESORT -->
-
-        <div style="display:inline-block; width: 100%;">
-          <div class="project-left">
-            <p class="project-font">MuseSort</p>
-            <p class="project-font2">
-              MuseSort is a sorting algorithm visualizer and auralizer (turns sorting algorithms into music), done all
-              in your browser.
-
-              <br><br>
-
-              View on <a href="https://github.com/kai-wei-mo/muse-sort" target="_blank">GitHub</a>. See the live demo on
-              <a href="https://kai-wei-mo.github.io/muse-sort/" target="_blank">GitHub Pages</a>. Created with React and
-              Node.
-
-            </p>
-          </div>
-
-          <div class="project-right">
-            <img src="https://raw.githubusercontent.com/kai-wei-mo/muse-sort/main/src/assets/demo.PNG" alt="MuseSort">
-          </div>
-        </div>
-
-        <!-- READY SET GROW -->
-
-        <div style="display:inline-block; width: 100%;">
-          <div class="project-left">
-            <p class="project-font">Ready Set Grow</p>
-            <p class="project-font2">
-              Ready Set Grow is a smart plant management and monitoring system that enables users to take care of their
-              plants remotely.
-
-              <br><br>
-
-              View on <a href="https://github.com/kai-wei-mo/ready-set-grow" target="_blank">GitHub</a>. The mobile app
-              is created with Android Studio, Java, AWS (DynamoDB, Lambda, API Gateway), and Node.js. The monitoring
-              system is created with Arduino and C++.
-
-            </p>
-          </div>
-
-          <div class="project-right">
-            <img src="./media/img/ready-set-grow.png" alt="Ready Set Grow">
-          </div>
-        </div>
-
-        <!-- CHESS -->
-
-        <div style="display:inline-block; width: 100%;">
-          <div class="project-left">
-            <p class="project-font">Chess</p>
-            <p class="project-font2">
-              My CS247 final project. The game of chess, featuring multiplayer and 4 levels of computer difficulty.
-              This project tightly follows proper OOP principles and design patterns such as the Observer Pattern and
-              MVC as learned in class. The code is available upon request.
-
-              <br><br>
-
-              Created with
-              C++ and SDL.
-
-            </p>
-          </div>
-
-          <div class="project-right">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/ChessSet.jpg
-            " alt="Chess">
-          </div>
-        </div>
-
-
+      </div>
     </section>
     <hr class="m-0">
 
@@ -552,8 +532,8 @@
             <br><br>
 
             If you have an opportunity in mind, reach out on <a href="https://www.linkedin.com/in/kai-wei-mo"
-              target="_blank">LinkedIn</a> or send me an email at
-            <a href="mailto:kaiweimo5@gmail.com">kaiweimo5@gmail.com</a> — you can also do that below.
+              target="_blank" rel="noopener noreferrer">LinkedIn</a> or send me an email at
+            <a href="mailto:kaiweimo5@gmail.com">kaiweimo5@gmail.com</a> - you can also do that below.
 
             <br><br>
 
@@ -565,42 +545,43 @@
 
           <form class="contact-form" action="https://formsubmit.co/kaiweimo5%2Bwebsite@gmail.com" method="POST">
             <input type="hidden" name="_subject" value="New message from kaiweimo.com">
-            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_captcha" value="true">
             <input type="hidden" name="_next" value="https://kaiweimo.com/#contact">
             <input type="text" name="_honey" style="display:none">
 
             <div class="form-group">
               <label for="contact-name">Name</label>
-              <input type="text" class="form-control" id="contact-name" name="name" placeholder="Your name" required>
+              <input type="text" class="form-control" id="contact-name" name="name" placeholder="Your name"
+                maxlength="100" autocomplete="name" required>
             </div>
 
             <div class="form-group">
               <label for="contact-email">Email</label>
               <input type="email" class="form-control" id="contact-email" name="email"
-                placeholder="you@example.com" required>
+                placeholder="you@example.com" maxlength="254" autocomplete="email" required>
             </div>
 
             <div class="form-group">
               <label for="contact-message">Message</label>
               <textarea class="form-control" id="contact-message" name="message" rows="5"
-                placeholder="What's on your mind?" required></textarea>
+                placeholder="What's on your mind?" maxlength="5000" required></textarea>
             </div>
 
             <button type="submit" class="contact-submit">Send message</button>
           </form>
         </div>
 
-        <strong>(This website was last updated on 27 May 2026.)</strong>
+        <strong>(This website was last updated on 02 December 2026.)</strong>
 
         <div class="social-icons">
-          <a href="https://github.com/kai-wei-mo" target="_blank">
+          <a href="https://github.com/kai-wei-mo" target="_blank" rel="noopener noreferrer">
             <i class="fab fa-github"></i>
           </a>
-          <a href="https://www.linkedin.com/in/kai-wei-mo" target="_blank">
+          <a href="https://www.linkedin.com/in/kai-wei-mo" target="_blank" rel="noopener noreferrer">
             <i class="fab fa-linkedin-in"></i>
           </a>
-          <a href="./media/Kai_Wei_Mo_Resume.pdf" target="_blank">
-            <i class="fas fa-file-pdf"></i>
+          <a href="./media/Kai_Wei_Mo_Resume.pdf" target="_blank" rel="noopener noreferrer">
+            <i class="fas fa-file-lines"></i>
           </a>
         </div>
       </div>
@@ -624,9 +605,6 @@
   <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="./js/confetti.js"></script>
   <script src="./js/resume.min.js"></script>
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>AOS.init();</script>
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <script>
     document.querySelectorAll('a.js-scroll-trigger').forEach(link => {
       link.addEventListener('click', event => {
